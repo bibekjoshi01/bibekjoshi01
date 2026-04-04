@@ -1,6 +1,8 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/107404712/226938124-f65c8087-4cae-472a-ad1f-60f669f71bd4.png" width="200"/></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=bibekjoshi01&style=flat-square&color=blue" alt=""></p>
 
+[![committers.top badge](https://user-badge.committers.top/nepal_private/bibekjoshi01.svg?cache_bust=1)](https://user-badge.committers.top/nepal_private/bibekjoshi01)
+
 <h1 align="center">Hey, Its me Bibek Joshi! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"> 
  </h1>
 <div align="center">
@@ -14,5 +16,3 @@
 <img src=https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
 </a>
 </div>
-
-[![committers.top badge](https://user-badge.committers.top/nepal_private/bibekjoshi01.svg?cache_bust=1)](https://user-badge.committers.top/nepal_private/bibekjoshi01)
