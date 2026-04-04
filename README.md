@@ -15,4 +15,4 @@
 </a>
 </div>
 
-[![committers.top badge](https://user-badge.committers.top/nepal_private/USERNAME.svg)](https://user-badge.committers.top/nepal_private/bibekjoshi01)
+[![committers.top badge](https://user-badge.committers.top/nepal_private/bibekjoshi01.svg?cache_bust=1)](https://user-badge.committers.top/nepal_private/bibekjoshi01)
